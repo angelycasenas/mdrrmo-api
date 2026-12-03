@@ -247,14 +247,15 @@ try {
    ]);
 
 } catch (Throwable $e) {
-   // Keep detailed errors in Render logs, not in the public response.
-   error_log(
-       'MDRRMO create incident API error: ' .
-       get_class($e) . ': ' . $e->getMessage()
-   );
 
-   respond(500, [
-       'success' => false,
-       'message' => 'Unable to save the emergency report. Check the Render server logs.'
-   ]);
+    error_log(
+        'MDRRMO CREATE INCIDENT ERROR: ' .
+        get_class($e) . ': ' . $e->getMessage()
+    );
+
+    respond(500, [
+        'success' => false,
+        'message' => 'Unable to save the emergency report.',
+        'error_code' => 'INCIDENT_SAVE_FAILED'
+    ]);
 }
