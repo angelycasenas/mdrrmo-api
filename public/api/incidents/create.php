@@ -8,7 +8,6 @@ declare(strict_types=1);
 * Inserts an emergency report into public.emergency_incidents.
 * Creates the required PostGIS geom value from longitude/latitude.
 */
-
 header('Content-Type: application/json; charset=utf-8');
 header('Access-Control-Allow-Origin: https://mdrrmo-constituents-lgbw.hatchable.site');
 header('Access-Control-Allow-Methods: POST, OPTIONS');
@@ -40,7 +39,7 @@ if ($_SERVER['REQUEST_METHOD'] !== 'POST') {
 
 try {
    // db_connection.php is in the repository's src directory.
-   require_once DIR . '/../../../src/db_connection.php';
+   require_once __DIR__ . '/../../../src/db_connection.php';
 
    if (!function_exists('getDatabaseConnection')) {
        throw new RuntimeException(
