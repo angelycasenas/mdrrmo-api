@@ -10,7 +10,7 @@ declare(strict_types=1);
 */
 
 header('Content-Type: application/json; charset=utf-8');
-header('Access-Control-Allow-Origin: https://https://mdrrmo-constituents-j0qq.hatchable.site');
+header('Access-Control-Allow-Origin: https://mdrrmo-constituents-lgbw.hatchable.site');
 header('Access-Control-Allow-Methods: POST, OPTIONS');
 header('Access-Control-Allow-Headers: Content-Type, Authorization');
 header('Access-Control-Max-Age: 86400');
